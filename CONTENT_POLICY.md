@@ -38,4 +38,4 @@ their author. An author can withdraw a plugin at any time by opening a pull requ
 
 By submitting you grant Melon a worldwide, royalty-free licence to review, sign, host and
 distribute your plugin and its listing; you keep your copyright. The full developer terms:
-[developer terms URL — published with the market].
+[DEVELOPER_TERMS.md](DEVELOPER_TERMS.md).
