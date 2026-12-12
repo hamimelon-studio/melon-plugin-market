@@ -1,0 +1,5 @@
+{
+    "keyId": "melon-market-1",
+    "payload": "{\n  \"format\": 1,\n  \"sequence\": 1,\n  \"revoked\": []\n}\n",
+    "signature": "c8CAK3fQ6jUX/0yChJkTkMAyuGXZDBAMh6h/RWtBppmy/TpfYZVH0YSwdv8j9ofxINzLcaL+VmETPCRKrO5bDg=="
+}
